@@ -16,7 +16,7 @@ require (
 	github.com/h0tak88r/confused2 v0.0.0-20251024120607-be290e443862
 	github.com/hahwul/dalfox/v2 v2.12.0
 	github.com/hashicorp/go-retryablehttp v0.7.8
-	github.com/jackc/pgx/v5 v5.7.6
+	github.com/jackc/pgx/v5 v5.9.2
 	github.com/joeguo/tldextract v0.0.0-20220507100122-d83daa6adef8
 	github.com/miekg/dns v1.1.68
 	github.com/projectdiscovery/dnsx v1.2.2
